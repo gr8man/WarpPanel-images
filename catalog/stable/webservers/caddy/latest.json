@@ -2,9 +2,9 @@
     "name": "WarpPanel CADDY Web Server (stable)",
     "server": "caddy",
     "channel": "stable",
-    "build_id": "20261129",
-    "build_date": "20261129",
-    "build_timestamp": "2026-11-29T05:49:29+00:00",
+    "build_id": "20261130",
+    "build_date": "20261130",
+    "build_timestamp": "2026-11-30T06:26:15+00:00",
     "target": "caddy",
     "base_image": "caddy:2.8-alpine",
     "registry": "ghcr.io/gr8man",
@@ -44,5 +44,5 @@
         "fastcgi_php"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-11-29T05:49:29+00:00"
+    "verified_at": "2026-11-30T06:26:15+00:00"
 }
