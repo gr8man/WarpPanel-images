@@ -3,9 +3,9 @@
     "product": "Traefik",
     "channel": "stable",
     "version": "3.2",
-    "build_id": "20261130",
-    "build_date": "20261130",
-    "build_timestamp": "2026-11-30T06:26:15+00:00",
+    "build_id": "20261201",
+    "build_date": "20261201",
+    "build_timestamp": "2026-12-01T14:31:42+00:00",
     "target": "traefik-v3_2",
     "base_image": "traefik:v3.2",
     "registry": "ghcr.io/gr8man",
@@ -34,5 +34,5 @@
         ]
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-11-30T06:26:15+00:00"
+    "verified_at": "2026-12-01T14:31:41+00:00"
 }
