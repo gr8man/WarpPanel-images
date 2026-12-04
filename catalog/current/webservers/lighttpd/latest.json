@@ -2,28 +2,28 @@
     "name": "WarpPanel LIGHTTPD Web Server (current)",
     "server": "lighttpd",
     "channel": "current",
-    "build_id": "20261202",
-    "build_date": "20261202",
-    "build_timestamp": "2026-12-02T20:21:26+00:00",
+    "build_id": "20261204",
+    "build_date": "20261204",
+    "build_timestamp": "2026-12-04T00:49:09+00:00",
     "target": "lighttpd",
     "base_image": "alpine:3.20",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/lighttpd:1.4-alpine-20261202",
+    "primary_tag": "ghcr.io/gr8man/lighttpd:1.4-alpine-20261204",
     "tags": [
         "1.4-alpine-current",
-        "1.4-alpine-20261202",
+        "1.4-alpine-20261204",
         "1.4-current",
-        "1.4-20261202",
+        "1.4-20261204",
         "latest-current",
-        "latest-20261202"
+        "latest-20261204"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/lighttpd:1.4-alpine-current",
-        "ghcr.io/gr8man/lighttpd:1.4-alpine-20261202",
+        "ghcr.io/gr8man/lighttpd:1.4-alpine-20261204",
         "ghcr.io/gr8man/lighttpd:1.4-current",
-        "ghcr.io/gr8man/lighttpd:1.4-20261202",
+        "ghcr.io/gr8man/lighttpd:1.4-20261204",
         "ghcr.io/gr8man/lighttpd:latest-current",
-        "ghcr.io/gr8man/lighttpd:latest-20261202"
+        "ghcr.io/gr8man/lighttpd:latest-20261204"
     ],
     "software_stack": {
         "software": "Lighttpd Ultra-Light Web Server (Alpine Linux)",
@@ -50,5 +50,5 @@
         "waf_basic"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-02T20:21:26+00:00"
+    "verified_at": "2026-12-04T00:49:09+00:00"
 }

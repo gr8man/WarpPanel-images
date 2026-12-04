@@ -3,9 +3,9 @@
     "category": "php_fpm",
     "channel": "stable",
     "version": "7.4",
-    "build_id": "20261202",
-    "build_date": "20261202",
-    "build_timestamp": "2026-12-02T20:21:26+00:00",
+    "build_id": "20261204",
+    "build_date": "20261204",
+    "build_timestamp": "2026-12-04T00:49:09+00:00",
     "exact_php_version": "7.4.33",
     "target": "php-fpm-7_4",
     "type": "legacy",
@@ -15,7 +15,7 @@
     "tags": [],
     "full_image_tags": [],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-02T20:21:26+00:00",
+    "verified_at": "2026-12-04T00:49:09+00:00",
     "software_stack": {
         "php": {
             "version": "7.4.33",
