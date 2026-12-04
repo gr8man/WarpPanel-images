@@ -4,7 +4,7 @@
     "channel": "current",
     "build_id": "20261204",
     "build_date": "20261204",
-    "build_timestamp": "2026-12-04T00:49:09+00:00",
+    "build_timestamp": "2026-12-04T13:06:44+00:00",
     "target": "caddy",
     "base_image": "caddy:2.8-alpine",
     "registry": "ghcr.io/gr8man",
@@ -62,5 +62,5 @@
         "fastcgi_php"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-04T00:49:09+00:00"
+    "verified_at": "2026-12-04T13:06:44+00:00"
 }

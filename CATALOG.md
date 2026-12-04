@@ -1,7 +1,7 @@
 # 🚀 WarpPanel Verified Container Images Catalog
 
 > **Release Channel:** `CURRENT`  
-> **Last Updated:** `2026-12-04T00:49:09+00:00`  
+> **Last Updated:** `2026-12-04T13:06:44+00:00`  
 > **Active Build ID:** `20261204`  
 > **Primary Registry:** `ghcr.io/gr8man`  
 

@@ -5,7 +5,7 @@
     "php_version": "8.5",
     "build_id": "20261204",
     "build_date": "20261204",
-    "build_timestamp": "2026-12-04T00:49:09+00:00",
+    "build_timestamp": "2026-12-04T13:06:44+00:00",
     "exact_php_version": "8.3.7",
     "target": "frankenphp-8_5",
     "base_image": "dunglas/frankenphp:latest-alpine",
@@ -28,7 +28,7 @@
         "ghcr.io/gr8man/frankenphp:dev-20261204"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-04T00:49:09+00:00",
+    "verified_at": "2026-12-04T13:06:44+00:00",
     "software_stack": {
         "engine": "FrankenPHP (Go / Caddy Module)",
         "webserver": "Caddy v2 with Automatic HTTPS",
