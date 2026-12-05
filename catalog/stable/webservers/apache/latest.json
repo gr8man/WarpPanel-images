@@ -2,9 +2,9 @@
     "name": "WarpPanel APACHE Web Server (stable)",
     "server": "apache",
     "channel": "stable",
-    "build_id": "20261204",
-    "build_date": "20261204",
-    "build_timestamp": "2026-12-04T13:06:44+00:00",
+    "build_id": "20261205",
+    "build_date": "20261205",
+    "build_timestamp": "2026-12-05T06:13:47+00:00",
     "target": "apache",
     "base_image": "httpd:2.4-alpine",
     "registry": "ghcr.io/gr8man",
@@ -39,5 +39,5 @@
         "waf_basic"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-04T13:06:44+00:00"
+    "verified_at": "2026-12-05T06:13:47+00:00"
 }
