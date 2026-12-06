@@ -3,9 +3,9 @@
     "type": "postgres",
     "channel": "stable",
     "version": "16",
-    "build_id": "20261205",
-    "build_date": "20261205",
-    "build_timestamp": "2026-12-05T06:13:47+00:00",
+    "build_id": "20261206",
+    "build_date": "20261206",
+    "build_timestamp": "2026-12-06T05:59:59+00:00",
     "target": "postgres-16",
     "base_image": "postgres:16-alpine",
     "registry": "ghcr.io/gr8man",
@@ -18,5 +18,5 @@
         "default_port": 5432
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-05T06:13:47+00:00"
+    "verified_at": "2026-12-06T05:59:59+00:00"
 }

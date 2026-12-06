@@ -2,32 +2,32 @@
     "name": "WarpPanel NGINX Web Server (current)",
     "server": "nginx",
     "channel": "current",
-    "build_id": "20261205",
-    "build_date": "20261205",
-    "build_timestamp": "2026-12-05T06:13:47+00:00",
+    "build_id": "20261206",
+    "build_date": "20261206",
+    "build_timestamp": "2026-12-06T05:59:59+00:00",
     "target": "nginx",
     "base_image": "nginx:1.27-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/nginx:1.27-alpine-20261205",
+    "primary_tag": "ghcr.io/gr8man/nginx:1.27-alpine-20261206",
     "tags": [
         "1.27-alpine-current",
-        "1.27-alpine-20261205",
+        "1.27-alpine-20261206",
         "1.27-current",
-        "1.27-20261205",
+        "1.27-20261206",
         "alpine-current",
-        "alpine-20261205",
+        "alpine-20261206",
         "latest-current",
-        "latest-20261205"
+        "latest-20261206"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/nginx:1.27-alpine-current",
-        "ghcr.io/gr8man/nginx:1.27-alpine-20261205",
+        "ghcr.io/gr8man/nginx:1.27-alpine-20261206",
         "ghcr.io/gr8man/nginx:1.27-current",
-        "ghcr.io/gr8man/nginx:1.27-20261205",
+        "ghcr.io/gr8man/nginx:1.27-20261206",
         "ghcr.io/gr8man/nginx:alpine-current",
-        "ghcr.io/gr8man/nginx:alpine-20261205",
+        "ghcr.io/gr8man/nginx:alpine-20261206",
         "ghcr.io/gr8man/nginx:latest-current",
-        "ghcr.io/gr8man/nginx:latest-20261205"
+        "ghcr.io/gr8man/nginx:latest-20261206"
     ],
     "software_stack": {
         "software": "Nginx Mainline (Alpine Linux)",
@@ -60,5 +60,5 @@
         "waf_basic"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-05T06:13:47+00:00"
+    "verified_at": "2026-12-06T05:59:59+00:00"
 }
