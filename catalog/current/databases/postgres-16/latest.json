@@ -3,24 +3,24 @@
     "type": "postgres",
     "channel": "current",
     "version": "16",
-    "build_id": "20261206",
-    "build_date": "20261206",
-    "build_timestamp": "2026-12-06T05:59:59+00:00",
+    "build_id": "20261207",
+    "build_date": "20261207",
+    "build_timestamp": "2026-12-07T06:27:45+00:00",
     "target": "postgres-16",
     "base_image": "postgres:16-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/postgres:16-alpine-20261206",
+    "primary_tag": "ghcr.io/gr8man/postgres:16-alpine-20261207",
     "tags": [
         "16-alpine-current",
-        "16-alpine-20261206",
+        "16-alpine-20261207",
         "16-current",
-        "16-20261206"
+        "16-20261207"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/postgres:16-alpine-current",
-        "ghcr.io/gr8man/postgres:16-alpine-20261206",
+        "ghcr.io/gr8man/postgres:16-alpine-20261207",
         "ghcr.io/gr8man/postgres:16-current",
-        "ghcr.io/gr8man/postgres:16-20261206"
+        "ghcr.io/gr8man/postgres:16-20261207"
     ],
     "software_stack": {
         "engine": "PostgreSQL Database Server (Alpine Linux)",
@@ -28,5 +28,5 @@
         "default_port": 5432
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-06T05:59:59+00:00"
+    "verified_at": "2026-12-07T06:27:45+00:00"
 }
