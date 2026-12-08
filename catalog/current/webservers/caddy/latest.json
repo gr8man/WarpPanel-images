@@ -2,32 +2,32 @@
     "name": "WarpPanel CADDY Web Server (current)",
     "server": "caddy",
     "channel": "current",
-    "build_id": "20261207",
-    "build_date": "20261207",
-    "build_timestamp": "2026-12-07T06:27:45+00:00",
+    "build_id": "20261208",
+    "build_date": "20261208",
+    "build_timestamp": "2026-12-08T10:51:04+00:00",
     "target": "caddy",
     "base_image": "caddy:2.8-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/caddy:2.8-alpine-20261207",
+    "primary_tag": "ghcr.io/gr8man/caddy:2.8-alpine-20261208",
     "tags": [
         "2.8-alpine-current",
-        "2.8-alpine-20261207",
+        "2.8-alpine-20261208",
         "2.8-current",
-        "2.8-20261207",
+        "2.8-20261208",
         "alpine-current",
-        "alpine-20261207",
+        "alpine-20261208",
         "latest-current",
-        "latest-20261207"
+        "latest-20261208"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/caddy:2.8-alpine-current",
-        "ghcr.io/gr8man/caddy:2.8-alpine-20261207",
+        "ghcr.io/gr8man/caddy:2.8-alpine-20261208",
         "ghcr.io/gr8man/caddy:2.8-current",
-        "ghcr.io/gr8man/caddy:2.8-20261207",
+        "ghcr.io/gr8man/caddy:2.8-20261208",
         "ghcr.io/gr8man/caddy:alpine-current",
-        "ghcr.io/gr8man/caddy:alpine-20261207",
+        "ghcr.io/gr8man/caddy:alpine-20261208",
         "ghcr.io/gr8man/caddy:latest-current",
-        "ghcr.io/gr8man/caddy:latest-20261207"
+        "ghcr.io/gr8man/caddy:latest-20261208"
     ],
     "software_stack": {
         "software": "Caddy v2 Standalone Web Server",
@@ -62,5 +62,5 @@
         "fastcgi_php"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-07T06:27:45+00:00"
+    "verified_at": "2026-12-08T10:51:04+00:00"
 }
