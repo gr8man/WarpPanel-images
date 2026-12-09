@@ -3,33 +3,33 @@
     "category": "php_fpm",
     "channel": "current",
     "version": "7.3",
-    "build_id": "20261208",
-    "build_date": "20261208",
-    "build_timestamp": "2026-12-08T10:51:04+00:00",
+    "build_id": "20261209",
+    "build_date": "20261209",
+    "build_timestamp": "2026-12-09T09:53:45+00:00",
     "exact_php_version": "7.3.33",
     "target": "php-fpm-7_3",
     "type": "legacy",
     "base_image": "php:7.3-fpm-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/php:7.3-fpm-alpine-20261208",
+    "primary_tag": "ghcr.io/gr8man/php:7.3-fpm-alpine-20261209",
     "tags": [
         "7.3-fpm-alpine-current",
-        "7.3-fpm-alpine-20261208",
+        "7.3-fpm-alpine-20261209",
         "7.3-fpm-current",
-        "7.3-fpm-20261208",
+        "7.3-fpm-20261209",
         "7.3-current",
-        "7.3-20261208"
+        "7.3-20261209"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/php:7.3-fpm-alpine-current",
-        "ghcr.io/gr8man/php:7.3-fpm-alpine-20261208",
+        "ghcr.io/gr8man/php:7.3-fpm-alpine-20261209",
         "ghcr.io/gr8man/php:7.3-fpm-current",
-        "ghcr.io/gr8man/php:7.3-fpm-20261208",
+        "ghcr.io/gr8man/php:7.3-fpm-20261209",
         "ghcr.io/gr8man/php:7.3-current",
-        "ghcr.io/gr8man/php:7.3-20261208"
+        "ghcr.io/gr8man/php:7.3-20261209"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-08T10:51:04+00:00",
+    "verified_at": "2026-12-09T09:53:45+00:00",
     "software_stack": {
         "php": {
             "version": "7.3.33",
