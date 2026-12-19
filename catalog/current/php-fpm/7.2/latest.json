@@ -3,33 +3,33 @@
     "category": "php_fpm",
     "channel": "current",
     "version": "7.2",
-    "build_id": "20261218",
-    "build_date": "20261218",
-    "build_timestamp": "2026-12-18T04:54:24+00:00",
+    "build_id": "20261219",
+    "build_date": "20261219",
+    "build_timestamp": "2026-12-19T04:33:43+00:00",
     "exact_php_version": "7.2.34",
     "target": "php-fpm-7_2",
     "type": "legacy",
     "base_image": "php:7.2-fpm-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/php:7.2-fpm-alpine-20261218",
+    "primary_tag": "ghcr.io/gr8man/php:7.2-fpm-alpine-20261219",
     "tags": [
         "7.2-fpm-alpine-current",
-        "7.2-fpm-alpine-20261218",
+        "7.2-fpm-alpine-20261219",
         "7.2-fpm-current",
-        "7.2-fpm-20261218",
+        "7.2-fpm-20261219",
         "7.2-current",
-        "7.2-20261218"
+        "7.2-20261219"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/php:7.2-fpm-alpine-current",
-        "ghcr.io/gr8man/php:7.2-fpm-alpine-20261218",
+        "ghcr.io/gr8man/php:7.2-fpm-alpine-20261219",
         "ghcr.io/gr8man/php:7.2-fpm-current",
-        "ghcr.io/gr8man/php:7.2-fpm-20261218",
+        "ghcr.io/gr8man/php:7.2-fpm-20261219",
         "ghcr.io/gr8man/php:7.2-current",
-        "ghcr.io/gr8man/php:7.2-20261218"
+        "ghcr.io/gr8man/php:7.2-20261219"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-18T04:54:24+00:00",
+    "verified_at": "2026-12-19T04:33:43+00:00",
     "software_stack": {
         "php": {
             "version": "7.2.34",
