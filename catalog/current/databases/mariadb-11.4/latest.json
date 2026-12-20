@@ -3,28 +3,28 @@
     "type": "mariadb",
     "channel": "current",
     "version": "11.4",
-    "build_id": "20261219",
-    "build_date": "20261219",
-    "build_timestamp": "2026-12-19T04:33:43+00:00",
+    "build_id": "20261220",
+    "build_date": "20261220",
+    "build_timestamp": "2026-12-20T03:49:43+00:00",
     "target": "mariadb-11_4",
     "base_image": "mariadb:11.4",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/mariadb:11.4-20261219",
+    "primary_tag": "ghcr.io/gr8man/mariadb:11.4-20261220",
     "tags": [
         "11.4-current",
-        "11.4-20261219",
+        "11.4-20261220",
         "lts-current",
-        "lts-20261219",
+        "lts-20261220",
         "latest-current",
-        "latest-20261219"
+        "latest-20261220"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/mariadb:11.4-current",
-        "ghcr.io/gr8man/mariadb:11.4-20261219",
+        "ghcr.io/gr8man/mariadb:11.4-20261220",
         "ghcr.io/gr8man/mariadb:lts-current",
-        "ghcr.io/gr8man/mariadb:lts-20261219",
+        "ghcr.io/gr8man/mariadb:lts-20261220",
         "ghcr.io/gr8man/mariadb:latest-current",
-        "ghcr.io/gr8man/mariadb:latest-20261219"
+        "ghcr.io/gr8man/mariadb:latest-20261220"
     ],
     "software_stack": {
         "engine": "MariaDB Server (Alpine Linux)",
@@ -35,5 +35,5 @@
         "default_port": 3306
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-19T04:33:43+00:00"
+    "verified_at": "2026-12-20T03:49:43+00:00"
 }
