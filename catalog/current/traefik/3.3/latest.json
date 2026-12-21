@@ -3,32 +3,32 @@
     "product": "Traefik",
     "channel": "current",
     "version": "3.3",
-    "build_id": "20261220",
-    "build_date": "20261220",
-    "build_timestamp": "2026-12-20T03:49:43+00:00",
+    "build_id": "20261221",
+    "build_date": "20261221",
+    "build_timestamp": "2026-12-21T04:49:15+00:00",
     "target": "traefik-v3_3",
     "base_image": "traefik:v3.3",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/traefik:3.3-20261220",
+    "primary_tag": "ghcr.io/gr8man/traefik:3.3-20261221",
     "tags": [
         "3.3-current",
-        "3.3-20261220",
+        "3.3-20261221",
         "v3.3-current",
-        "v3.3-20261220",
+        "v3.3-20261221",
         "v3-current",
-        "v3-20261220",
+        "v3-20261221",
         "latest-current",
-        "latest-20261220"
+        "latest-20261221"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/traefik:3.3-current",
-        "ghcr.io/gr8man/traefik:3.3-20261220",
+        "ghcr.io/gr8man/traefik:3.3-20261221",
         "ghcr.io/gr8man/traefik:v3.3-current",
-        "ghcr.io/gr8man/traefik:v3.3-20261220",
+        "ghcr.io/gr8man/traefik:v3.3-20261221",
         "ghcr.io/gr8man/traefik:v3-current",
-        "ghcr.io/gr8man/traefik:v3-20261220",
+        "ghcr.io/gr8man/traefik:v3-20261221",
         "ghcr.io/gr8man/traefik:latest-current",
-        "ghcr.io/gr8man/traefik:latest-20261220"
+        "ghcr.io/gr8man/traefik:latest-20261221"
     ],
     "software_stack": {
         "software": "Traefik v3.3 Cloud-Native Ingress & Reverse Proxy",
@@ -52,5 +52,5 @@
         ]
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-20T03:49:43+00:00"
+    "verified_at": "2026-12-21T04:49:15+00:00"
 }
