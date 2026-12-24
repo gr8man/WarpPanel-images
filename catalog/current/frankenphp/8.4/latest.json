@@ -3,28 +3,28 @@
     "category": "frankenphp",
     "channel": "current",
     "php_version": "8.4",
-    "build_id": "20261223",
-    "build_date": "20261223",
-    "build_timestamp": "2026-12-23T04:57:36+00:00",
+    "build_id": "20261224",
+    "build_date": "20261224",
+    "build_timestamp": "2026-12-24T05:02:33+00:00",
     "exact_php_version": "8.4.29",
     "target": "frankenphp-8_4",
     "base_image": "dunglas/frankenphp:1-php8.4-alpine",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/frankenphp:8.4-alpine-20261223",
+    "primary_tag": "ghcr.io/gr8man/frankenphp:8.4-alpine-20261224",
     "tags": [
         "8.4-alpine-current",
-        "8.4-alpine-20261223",
+        "8.4-alpine-20261224",
         "8.4-current",
-        "8.4-20261223"
+        "8.4-20261224"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/frankenphp:8.4-alpine-current",
-        "ghcr.io/gr8man/frankenphp:8.4-alpine-20261223",
+        "ghcr.io/gr8man/frankenphp:8.4-alpine-20261224",
         "ghcr.io/gr8man/frankenphp:8.4-current",
-        "ghcr.io/gr8man/frankenphp:8.4-20261223"
+        "ghcr.io/gr8man/frankenphp:8.4-20261224"
     ],
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-23T04:57:36+00:00",
+    "verified_at": "2026-12-24T05:02:33+00:00",
     "software_stack": {
         "engine": "FrankenPHP (Go / Caddy Module)",
         "webserver": "Caddy v2 with Automatic HTTPS",
