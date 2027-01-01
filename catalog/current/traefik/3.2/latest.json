@@ -3,24 +3,24 @@
     "product": "Traefik",
     "channel": "current",
     "version": "3.2",
-    "build_id": "20261231",
-    "build_date": "20261231",
-    "build_timestamp": "2026-12-31T05:11:16+00:00",
+    "build_id": "20270101",
+    "build_date": "20270101",
+    "build_timestamp": "2027-01-01T05:35:14+00:00",
     "target": "traefik-v3_2",
     "base_image": "traefik:v3.2",
     "registry": "ghcr.io/gr8man",
-    "primary_tag": "ghcr.io/gr8man/traefik:3.2-20261231",
+    "primary_tag": "ghcr.io/gr8man/traefik:3.2-20270101",
     "tags": [
         "3.2-current",
-        "3.2-20261231",
+        "3.2-20270101",
         "v3.2-current",
-        "v3.2-20261231"
+        "v3.2-20270101"
     ],
     "full_image_tags": [
         "ghcr.io/gr8man/traefik:3.2-current",
-        "ghcr.io/gr8man/traefik:3.2-20261231",
+        "ghcr.io/gr8man/traefik:3.2-20270101",
         "ghcr.io/gr8man/traefik:v3.2-current",
-        "ghcr.io/gr8man/traefik:v3.2-20261231"
+        "ghcr.io/gr8man/traefik:v3.2-20270101"
     ],
     "software_stack": {
         "software": "Traefik v3.2 Cloud-Native Ingress & Reverse Proxy",
@@ -44,5 +44,5 @@
         ]
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2026-12-31T05:11:16+00:00"
+    "verified_at": "2027-01-01T05:35:14+00:00"
 }
