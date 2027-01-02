@@ -3,9 +3,9 @@
     "type": "redis",
     "channel": "stable",
     "version": "7.2",
-    "build_id": "20270101",
-    "build_date": "20270101",
-    "build_timestamp": "2027-01-01T05:35:14+00:00",
+    "build_id": "20270102",
+    "build_date": "20270102",
+    "build_timestamp": "2027-01-02T05:00:40+00:00",
     "target": "redis-7_2",
     "base_image": "redis:7.2-alpine",
     "registry": "ghcr.io/gr8man",
@@ -20,5 +20,5 @@
         "default_port": 6379
     },
     "status": "VERIFIED_PASS",
-    "verified_at": "2027-01-01T05:35:14+00:00"
+    "verified_at": "2027-01-02T05:00:40+00:00"
 }
